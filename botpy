@@ -24,7 +24,7 @@ WEBAPP_URL = (
 ).strip()
 
 WITHDRAW_CHANNEL = "@dhhdhdhshhshc"
-BALANCE_CHANNEL = "@dhbsbsbsjsjj"
+BALANCE_CHANNEL = "@Blancejdk"
 SUPPORT_GROUP_ID = int(os.getenv("SUPPORT_GROUP_ID", "-1005616710710"))
 
 DEFAULT_WELCOME_MSG = (
